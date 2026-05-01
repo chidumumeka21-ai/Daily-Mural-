@@ -1,0 +1,6 @@
+{
+  "name": "DailyMural App",
+  "description": "A Flutter Android app setup for changing lock screen wallpapers and showing daily quotes. Includes a web-based mockup preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
